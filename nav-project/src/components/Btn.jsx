@@ -1,10 +1,18 @@
-import React from 'react'
+import React, { useState } from 'react'
 
-const Btn = () => {
+
+
+const Btn = ({onclick}) => {
+// const[count,setCount]=useState(0)
+ 
+// const click = ()=>{
+ 
+//   setCount(count+1)
+  
+// }
   return (
-    <div>
-       <button className='py-5 px-12.5 bg-white text-black rounded-full'>Order Online</button>
-    </div>
+      <button className='py-5 px-12.5 bg-sky-600 text-white rounded-full'
+       onClick={onclick} >Order now </button>
   )
 }
 

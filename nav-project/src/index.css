@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@200..700&display=swap');
 @import "tailwindcss";
 body{
   background: #000;
@@ -5,14 +6,50 @@ body{
 
 @theme {
   --breakpoint-*: initial;
-  --breakpoint-sm:540px ;
-  --breakpoint-md:720px ;
-  --breakpoint-lg:960px ;
+  --breakpoint-sm:576px ;
+  --breakpoint-md:768px ;
+  --breakpoint-lg:992px ;
   --breakpoint-xl:1170px ;
-  --breakpoint-xxl:1320px ;
+  --font-mine :"Stack Sans Notch", sans-serif;
 }
  @layer utilities{
   .container{
     margin: auto;
+    padding: 0px 20px;
+  }
+    .pulse{
+    animation: animate 2s linear infinite;
+    cursor: pointer
+}
+  
+ }
+ @layer base{
+  h2{
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    color: white;
+  }
+  p{
+    color: white;
+  }
+  span{
+    display: block;
   }
  }
+
+ @keyframes animate{
+    0%{
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.76),  0 0 0 0 rgba(255, 255, 255, 0.822);
+    }
+    40%{
+        box-shadow: 0 0 0 20px rgba(255, 255, 255, 0.356),  0 0 0 0 rgba(255, 255, 255, 0.377);
+    }
+    80%{
+        box-shadow: 0 0 0 30px rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+    }
+    100%{
+        box-shadow: 0 0 0 0 rgba(255,109,74,0.0),  0 0 0 30px rgba(255,109,74,0);
+    }
+    
+}
